@@ -1,0 +1,49 @@
+{
+    "courses": [
+        {
+            "id": "course_6",
+            "class_label": "Class 6",
+            "title": "Class 6 Maths",
+            "description": "Build number sense, fractions, geometry basics, and problem-solving confidence from the foundation stage.",
+            "playlist_url": "https://youtu.be/0A00GRMJZY0?si=LcXU6AKs3X8qC-LF"
+        },
+        {
+            "id": "course_8",
+            "class_label": "Class 8",
+            "title": "Class 8 Maths",
+            "description": "Master linear equations, exponents, algebraic expressions, and practical maths techniques for school tests.",
+            "playlist_url": "https://youtu.be/qQcoNb93hfs?si=Tcx4NS_ycBTUSncx"
+        },
+        {
+            "id": "course_9",
+            "class_label": "Class 9",
+            "title": "Class 9 Maths",
+            "description": "Get complete NCERT-focused support in algebra, coordinate geometry, statistics, and chapter-wise practice.",
+            "playlist_url": "https://youtu.be/1BL_AppwHMY?si=J4IBFHyC4JhxdXDI"
+        },
+        {
+            "id": "course_10",
+            "class_label": "Class 10",
+            "title": "Class 10 Maths",
+            "description": "Target board exam excellence through concept drills, past-paper practice, and strategic revision plans.",
+            "playlist_url": "https://youtu.be/5V6NztnJFJg?si=JJRaU8Qrj1ufEis3"
+        }
+    ],
+    "videos": [
+        {
+            "id": "video_6",
+            "title": "Class 6 Maths Playlist",
+            "url": "https://youtu.be/0A00GRMJZY0?si=LcXU6AKs3X8qC-LF"
+        },
+        {
+            "id": "video_8",
+            "title": "Class 8 Maths Playlist",
+            "url": "https://youtu.be/qQcoNb93hfs?si=Tcx4NS_ycBTUSncx"
+        },
+        {
+            "id": "video_9",
+            "title": "Class 9 Maths Playlist",
+            "url": "https://youtu.be/1BL_AppwHMY?si=J4IBFHyC4JhxdXDI"
+        }
+    ]
+}
